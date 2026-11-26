@@ -1,0 +1,111 @@
+2026-11-26T12:47:19.713-05:00  INFO 23072 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : Starting McpserverApplication v0.0.1-SNAPSHOT using Java 25.0.3 with PID 23072 (C:\Users\PrasadJoshi\Documents\development\mcpserver\target\mcpserver-0.0.1-SNAPSHOT.jar started by PrasadJoshi in C:\Users\PrasadJoshi\Documents\development\mcpserver)
+2026-11-26T12:47:19.716-05:00  INFO 23072 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-26T12:47:20.238-05:00  INFO 23072 --- [mcpserver] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-26T12:47:20.324-05:00  INFO 23072 --- [mcpserver] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 1 JPA repository interface.
+2026-11-26T12:47:20.728-05:00  INFO 23072 --- [mcpserver] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-26T12:47:20.776-05:00  INFO 23072 --- [mcpserver] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-11-26T12:47:21.080-05:00  INFO 23072 --- [mcpserver] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-26T12:47:21.110-05:00  INFO 23072 --- [mcpserver] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-26T12:47:21.317-05:00  INFO 23072 --- [mcpserver] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:C:\Users\PrasadJoshi\chatmemory user=PRASAD
+2026-11-26T12:47:21.318-05:00  INFO 23072 --- [mcpserver] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-26T12:47:21.351-05:00  INFO 23072 --- [mcpserver] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:C:\Users\PrasadJoshi\chatmemory]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: CHATMEMORY/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-26T12:47:21.829-05:00  INFO 23072 --- [mcpserver] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-26T12:47:21.868-05:00  INFO 23072 --- [mcpserver] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T12:47:21.954-05:00  INFO 23072 --- [mcpserver] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-26T12:47:22.382-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-11-26T12:47:22.747-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 2
+2026-11-26T12:47:22.748-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-11-26T12:47:22.754-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-11-26T12:47:22.759-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-11-26T12:47:22.765-05:00  INFO 23072 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-11-26T12:47:23.212-05:00  INFO 23072 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : Started McpserverApplication in 3.813 seconds (process running for 4.178)
+2026-11-26T12:47:23.260-05:00 DEBUG 23072 --- [mcpserver] [SpringApplicationShutdownHook] m.s.w.t.WebMvcSseServerTransportProvider : Initiating graceful shutdown with 0 active sessions
+2026-11-26T12:47:23.280-05:00 DEBUG 23072 --- [mcpserver] [SpringApplicationShutdownHook] m.s.w.t.WebMvcSseServerTransportProvider : Graceful shutdown completed
+2026-11-26T12:47:23.281-05:00 DEBUG 23072 --- [mcpserver] [SpringApplicationShutdownHook] m.s.w.t.WebMvcSseServerTransportProvider : Initiating graceful shutdown with 0 active sessions
+2026-11-26T12:47:23.281-05:00 DEBUG 23072 --- [mcpserver] [SpringApplicationShutdownHook] m.s.w.t.WebMvcSseServerTransportProvider : Graceful shutdown completed
+2026-11-26T12:47:23.283-05:00  INFO 23072 --- [mcpserver] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T12:47:23.285-05:00  INFO 23072 --- [mcpserver] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-26T12:47:23.289-05:00  INFO 23072 --- [mcpserver] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-26T12:50:04.607-05:00  INFO 22796 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : Starting McpserverApplication v0.0.1-SNAPSHOT using Java 25.0.3 with PID 22796 (C:\Users\PrasadJoshi\Documents\development\mcpserver\target\mcpserver-0.0.1-SNAPSHOT.jar started by PrasadJoshi in C:\Users\PrasadJoshi\Documents\development\mcpserver)
+2026-11-26T12:50:04.610-05:00  INFO 22796 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-26T12:50:05.048-05:00  INFO 22796 --- [mcpserver] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-26T12:50:05.142-05:00  INFO 22796 --- [mcpserver] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 86 ms. Found 1 JPA repository interface.
+2026-11-26T12:50:05.530-05:00  INFO 22796 --- [mcpserver] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-26T12:50:05.567-05:00  INFO 22796 --- [mcpserver] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-11-26T12:50:05.859-05:00  INFO 22796 --- [mcpserver] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-26T12:50:05.878-05:00  INFO 22796 --- [mcpserver] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-26T12:50:06.113-05:00  INFO 22796 --- [mcpserver] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:C:\Users\PrasadJoshi\chatmemory user=PRASAD
+2026-11-26T12:50:06.114-05:00  INFO 22796 --- [mcpserver] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-26T12:50:06.144-05:00  INFO 22796 --- [mcpserver] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:C:\Users\PrasadJoshi\chatmemory]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: CHATMEMORY/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-26T12:50:06.671-05:00  INFO 22796 --- [mcpserver] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-26T12:50:06.702-05:00  INFO 22796 --- [mcpserver] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T12:50:06.782-05:00  INFO 22796 --- [mcpserver] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-26T12:50:06.986-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-11-26T12:50:07.399-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 2
+2026-11-26T12:50:07.400-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-11-26T12:50:07.405-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-11-26T12:50:07.408-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-11-26T12:50:07.414-05:00  INFO 22796 --- [mcpserver] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-11-26T12:50:07.659-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{"sampling":{},"elicitation":{"form":{},"url":{}},"roots":{"listChanged":true},"tasks":{"list":{},"cancel":{},"requests":{"sampling":{"createMessage":{}},"elicitation":{"create":{}}}},"extensions":{"io.modelcontextprotocol/tasks":{},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"],"elicitation":{}},"io.modelcontextprotocol/skills":{}}},"clientInfo":{"name":"mcp-inspector","version":"2.13.0"}},"jsonrpc":"2.0","id":0}
+2026-11-26T12:50:07.660-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{"sampling":{},"elicitation":{"form":{},"url":{}},"roots":{"listChanged":true},"tasks":{"list":{},"cancel":{},"requests":{"sampling":{"createMessage":{}},"elicitation":{"create":{}}}},"extensions":{"io.modelcontextprotocol/tasks":{},"io.modelcontextprotocol/ui":{"mimeTypes":["text/html;profile=mcp-app"],"elicitation":{}},"io.modelcontextprotocol/skills":{}}},"clientInfo":{"name":"mcp-inspector","version":"2.13.0"}},"jsonrpc":"2.0","id":0}
+2026-11-26T12:50:07.765-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=initialize, id=0, params={protocolVersion=2025-11-25, capabilities={sampling={}, elicitation={form={}, url={}}, roots={listChanged=true}, tasks={list={}, cancel={}, requests={sampling={createMessage={}}, elicitation={create={}}}}, extensions={io.modelcontextprotocol/tasks={}, io.modelcontextprotocol/ui={mimeTypes=[text/html;profile=mcp-app], elicitation={}}, io.modelcontextprotocol/skills={}}}, clientInfo={name=mcp-inspector, version=2.13.0}}]
+2026-11-26T12:50:07.869-05:00  INFO 22796 --- [mcpserver] [pool-2-thread-1] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-11-25, Capabilities: ClientCapabilities[experimental=null, roots=RootCapabilities[listChanged=true], sampling=Sampling[], elicitation=Elicitation[form=Form[], url=Url[]], extensions={io.modelcontextprotocol/tasks={}, io.modelcontextprotocol/ui={mimeTypes=[text/html;profile=mcp-app], elicitation={}}, io.modelcontextprotocol/skills={}}], Info: Implementation[name=mcp-inspector, title=null, version=2.13.0, description=null, icons=null, websiteUrl=null]
+2026-11-26T12:50:08.207-05:00  INFO 22796 --- [mcpserver] [main] c.e.mcpserver.McpserverApplication       : Started McpserverApplication in 3.853 seconds (process running for 4.232)
+2026-11-26T12:50:08.284-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"jsonrpc":"2.0","method":"notifications/initialized"}
+2026-11-26T12:50:08.286-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"jsonrpc":"2.0","method":"notifications/initialized"}
+2026-11-26T12:50:08.300-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received notification: JSONRPCNotification[jsonrpc=2.0, method=notifications/initialized, params=null]
+2026-11-26T12:50:08.390-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"resources/list","jsonrpc":"2.0","id":1,"params":{"_meta":{"progressToken":1}}}
+2026-11-26T12:50:08.392-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"resources/list","jsonrpc":"2.0","id":1,"params":{"_meta":{"progressToken":1}}}
+2026-11-26T12:50:08.394-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=resources/list, id=1, params={_meta={progressToken=1}}]
+2026-11-26T12:50:08.404-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"tools/list","jsonrpc":"2.0","id":2,"params":{"_meta":{"progressToken":2}}}
+2026-11-26T12:50:08.407-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"tools/list","jsonrpc":"2.0","id":2,"params":{"_meta":{"progressToken":2}}}
+2026-11-26T12:50:08.409-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=tools/list, id=2, params={_meta={progressToken=2}}]
+2026-11-26T12:50:08.438-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"prompts/list","jsonrpc":"2.0","id":3,"params":{"_meta":{"progressToken":3}}}
+2026-11-26T12:50:08.439-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"prompts/list","jsonrpc":"2.0","id":3,"params":{"_meta":{"progressToken":3}}}
+2026-11-26T12:50:08.440-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=prompts/list, id=3, params={_meta={progressToken=3}}]
+2026-11-26T12:50:08.449-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"resources/templates/list","jsonrpc":"2.0","id":4,"params":{"_meta":{"progressToken":4}}}
+2026-11-26T12:50:08.452-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"resources/templates/list","jsonrpc":"2.0","id":4,"params":{"_meta":{"progressToken":4}}}
+2026-11-26T12:50:08.455-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=resources/templates/list, id=4, params={_meta={progressToken=4}}]
+2026-11-26T12:51:10.897-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"tools/call","params":{"name":"getTicketStatus","arguments":{"username":"pjoshi001"},"_meta":{"progressToken":5}},"jsonrpc":"2.0","id":5}
+2026-11-26T12:51:10.901-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"tools/call","params":{"name":"getTicketStatus","arguments":{"username":"pjoshi001"},"_meta":{"progressToken":5}},"jsonrpc":"2.0","id":5}
+2026-11-26T12:51:10.906-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=tools/call, id=5, params={name=getTicketStatus, arguments={username=pjoshi001}, _meta={progressToken=5}}]
+2026-11-26T12:51:11.186-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Fetching tickets for user: pjoshi001
+2026-11-26T12:51:15.075-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Found 0 tickets for user: pjoshi001
+2026-11-26T12:51:34.348-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"tools/call","params":{"name":"createTicket","arguments":{"helpDeskTicketRequest":{"issue":"Not able to connect to MCP","username":"pjoshi001"}},"_meta":{"progressToken":6}},"jsonrpc":"2.0","id":6}
+2026-11-26T12:51:34.350-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"tools/call","params":{"name":"createTicket","arguments":{"helpDeskTicketRequest":{"issue":"Not able to connect to MCP","username":"pjoshi001"}},"_meta":{"progressToken":6}},"jsonrpc":"2.0","id":6}
+2026-11-26T12:51:34.352-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=tools/call, id=6, params={name=createTicket, arguments={helpDeskTicketRequest={issue=Not able to connect to MCP, username=pjoshi001}}, _meta={progressToken=6}}]
+2026-11-26T12:51:34.358-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Creating support ticket for user: HelpDeskTicketRequest[issue=Not able to connect to MCP, username=pjoshi001] with request details: {}
+2026-11-26T12:51:34.519-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Ticket created successfully. Ticket ID: 1, Username: pjoshi001
+2026-11-26T12:51:44.271-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Received JSON message: {"method":"tools/call","params":{"name":"getTicketStatus","arguments":{"username":"pjoshi001"},"_meta":{"progressToken":7}},"jsonrpc":"2.0","id":7}
+2026-11-26T12:51:44.275-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] io.modelcontextprotocol.spec.McpSchema   : Received JSON message: {"method":"tools/call","params":{"name":"getTicketStatus","arguments":{"username":"pjoshi001"},"_meta":{"progressToken":7}},"jsonrpc":"2.0","id":7}
+2026-11-26T12:51:44.279-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpServerSession                : Received request: JSONRPCRequest[jsonrpc=2.0, method=tools/call, id=7, params={name=getTicketStatus, arguments={username=pjoshi001}, _meta={progressToken=7}}]
+2026-11-26T12:51:44.286-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Fetching tickets for user: pjoshi001
+2026-11-26T12:51:44.295-05:00  INFO 22796 --- [mcpserver] [boundedElastic-1] c.example.mcpserver.tools.HelpDeskTool   : Found 1 tickets for user: pjoshi001
+2026-11-26T13:39:49.535-05:00 DEBUG 22796 --- [mcpserver] [pool-2-thread-1] i.m.spec.McpTransport                    : Session transport closed
+2026-11-26T13:39:49.567-05:00 DEBUG 22796 --- [mcpserver] [SpringApplicationShutdownHook] i.m.spec.McpTransport                    : Session transport closing gracefully
+2026-11-26T13:39:49.568-05:00 DEBUG 22796 --- [mcpserver] [SpringApplicationShutdownHook] i.m.spec.McpTransport                    : Session transport closing gracefully
+2026-11-26T13:39:49.570-05:00  INFO 22796 --- [mcpserver] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T13:39:49.585-05:00  INFO 22796 --- [mcpserver] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-26T13:39:49.589-05:00  INFO 22796 --- [mcpserver] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
